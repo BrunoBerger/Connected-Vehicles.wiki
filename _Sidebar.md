@@ -3,7 +3,6 @@
 * [Requirements][req]
 * [Use Cases][use]
 * [Implementation][imp]
-#
 
 
 [home]: https://github.com/BrunoBerger/Connected-Vehicles/wiki
