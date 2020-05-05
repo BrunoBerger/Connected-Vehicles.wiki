@@ -1,10 +1,10 @@
 [Home][home]
-***
-[Requirements][req]
+#
+* [Requirements][req]
+* [Use Cases][use]
+* [Implementation][imp]
+#
 
-[Use Cases][use]
-
-[Implementation][imp]
 
 [home]: https://github.com/BrunoBerger/Connected-Vehicles/wiki
 
